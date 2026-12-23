@@ -1,21 +1,27 @@
-# Three Texas cities. Three economic stories.
+# The San Antonio Paradox: Population, GDP, and Opportunity
 
-A mobile-friendly, narrated visual story comparing Dallas, Austin, and San Antonio using the charts and analysis from Kalkidan Yibeltal Mulat's DS 4023 final project.
+A narrated visual story by Kalkidan Yibeltal Mulat, built from the DS 4023 Data Visualization project.
 
-## What the page covers
+The story follows the intended order: compare each metro’s share of the Texas population, compare its share of Texas GDP, then explore the poster’s explanation using educational attainment, occupational mix, and wages.
 
-1. The 2023 population share and GDP contribution comparisons in the project poster.
-2. The 2023 educational attainment chart in the project poster.
-3. BLS May 2024 occupation wage distributions and employment by wage tier.
-4. A narrated synthesis with visible text transcripts and chart zoom controls.
+## Story chapters
 
-The population, GDP, and education figures are presented as contextual 2023 series from the project notebook/poster. Wage and occupational employment estimates use the BLS May 2024 OEWS metro data. The page calls out that the indicators are from different years and that the analysis is descriptive rather than causal.
+1. Population shares for Dallas, Austin, and San Antonio.
+2. GDP contributions and the population-to-output gap.
+3. The poster’s explanation: education and occupational mix.
+4. BLS May 2024 wage distributions and the project’s occupation wage tiers.
+5. A synthesis and the project’s limits.
+
+The page includes browser narration with visible transcripts and charts that can be enlarged. The 2023 population/GDP indicators and ACS 2019–2023 educational attainment comparison are kept distinct from BLS May 2024 occupation estimates. The interpretation is descriptive, not a causal analysis.
+
+## Data references
+
+- [BLS OEWS May 2024 metropolitan estimates](https://www.bls.gov/oes/2024/may/oessrcma.htm)
+- [BEA GDP by County and Metropolitan Area, 2023](https://www.bea.gov/news/2024/gross-domestic-product-county-and-metropolitan-area-2023)
+- [Census ACS 2023 S1501 educational attainment](https://data.census.gov/table/ACSST5Y2023.S1501)
 
 ## Publish with GitHub Pages
 
-1. Create a public GitHub repository named `texas-metro-economy-story` under your account.
-2. Copy `index.html` and the `site-assets` folder to the repository root, then commit and push to `main`.
-3. In the repository, open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, then choose `main` and `/ (root)` and save.
-4. GitHub will show the public URL after the first deployment. For account `mkalkidan`, it will be `https://mkalkidan.github.io/texas-metro-economy-story/`.
+The repository is published from the `main` branch at the root. Updates to `index.html` and the chart files will deploy automatically after they are committed to `main`.
 
-GitHub's current setup guide: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+Public page: https://mkalkidan.github.io/texas-metro-economy-story/
